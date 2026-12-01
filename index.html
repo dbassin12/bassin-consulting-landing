@@ -239,9 +239,6 @@ h2{font-size:clamp(30px,4.3vw,50px);font-weight:700;letter-spacing:-.038em;line-
 .record-top em svg{width:15px;height:15px;fill:none;stroke:var(--copper);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .record-rows{display:grid;gap:9px;margin-top:14px}
 .record-rows i{display:block;height:9px;border-radius:5px;background:rgba(42,37,48,.11);transform-origin:left}
-.steps-mini{display:grid;gap:10px;margin-top:20px;counter-reset:s}
-.steps-mini li{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:baseline;font-size:16px;line-height:1.5;color:var(--plum);counter-increment:s}
-.steps-mini li::before{content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(192,120,66,.14);font:700 13px var(--display);color:var(--copper-ink)}
 
 /* work visual: the call pipeline (plumbing) */
 .pipe{background:var(--plum);border-radius:12px;padding:clamp(22px,3vw,34px);box-shadow:var(--shadow-lift)}
@@ -258,7 +255,6 @@ h2{font-size:clamp(30px,4.3vw,50px);font-weight:700;letter-spacing:-.038em;line-
 .track{display:flex;flex-direction:column;gap:14px;padding:30px 0 34px;border-top:2px solid var(--plum)}
 .track h3{font-size:clamp(22px,2.2vw,27px);letter-spacing:-.03em}
 .track > p{font-size:16.5px;line-height:1.65}
-.track-h{margin-top:6px;font:700 12px/1.4 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .ticks{display:grid;gap:8px}
 .ticks li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.5;color:var(--plum)}
 .ticks li::before{content:"";flex:none;width:14px;height:10px;transform:translateY(1px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 10' fill='none' stroke='%23C07842' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 5.2 5 8.5l7.5-7'/%3E%3C/svg%3E") center/contain no-repeat}
@@ -303,9 +299,6 @@ h2{font-size:clamp(30px,4.3vw,50px);font-weight:700;letter-spacing:-.038em;line-
   .steps li:not(:last-child)::after{display:none}
   .steps h3{padding-top:0}
 }
-.fit{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:clamp(36px,5vw,56px);padding-top:28px;border-top:1px solid var(--line)}
-.fit strong{font:700 15px var(--display);color:var(--plum);margin-right:6px}
-.fit > span{border:1px solid var(--line);background:var(--cream);border-radius:6px;padding:8px 12px;font:600 14px/1.3 var(--display);color:var(--plum)}
 
 /* about */
 .about{display:grid;gap:clamp(28px,4vw,56px)}
@@ -489,12 +482,6 @@ form .btn{width:100%;margin-top:4px}
           <p class="record-top"><span>Case management system</span><em><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 10.8C5.3 12.3 6.7 13.8 8 15.6C10.4 10.9 13.5 7 17 3.6"/></svg>Checked by staff</em></p>
           <div class="record-rows" aria-hidden="true"><i style="--r:0;width:62%"></i><i style="--r:1;width:84%"></i><i style="--r:2;width:48%"></i><i style="--r:3;width:71%"></i></div>
         </div>
-        <ol class="steps-mini">
-          <li>Reads a new email, phone note, or intake form</li>
-          <li>Pulls out the details the case needs</li>
-          <li>Puts them into the case management system</li>
-          <li>The attorney's team checks it and moves on</li>
-        </ol>
       </div>
       <figure class="case-quote rv">
         <blockquote><p>"I was spending hours every week just organizing new client information: pulling details out of emails, phone notes, and intake forms into our case management system. David built us an AI workflow that handles the extraction automatically. What used to take my paralegal half a day now takes minutes. But the best part is he actually showed us how it works so we're not dependent on him."</p></blockquote>
@@ -566,23 +553,17 @@ form .btn{width:100%;margin-top:4px}
       <article class="track rv">
         <h3>Small businesses</h3>
         <p>You tell me what's eating your time. I build the fix and walk you through it until you can run it yourself.</p>
-        <p class="track-h">Built so far</p>
-        <ul class="ticks"><li>Phone calls turned into CRM deals</li><li>Voice notes turned into job records</li><li>Client intake pulled from emails and forms</li></ul>
         <div class="track-links"><a class="tl" href="#work">See the work</a></div>
       </article>
       <article class="track rv" style="--i:1">
         <h3>Schools</h3>
         <p>I'm on my school's AI Task Force. I run demos for the whole faculty, coach teachers one-on-one, and helped write our AI rules. This is the same work I offer other schools.</p>
-        <p class="track-h">Workshop topics</p>
-        <ul class="ticks"><li>Plan a whole year with AI</li><li>Automate report comments, weekly emails, and grade transfers</li><li>Check AI like a grader</li><li>Turn a unit into a review game</li></ul>
         <p class="fine">Student names come out before anything goes to AI.</p>
         <div class="track-links"><a class="tl" href="/schools">More for schools</a><a class="tl" href="https://dbassin12.github.io/ai-workshop/">A sample workshop plan</a><a class="tl" href="https://dbassin12.github.io/ai-guidelines/">Sample AI guidelines</a></div>
       </article>
       <article class="track rv" style="--i:2">
         <h3><span class="nw">Ed-tech</span> teams</h3>
         <p>I teach 106 students a year. I put your product or AI-made content through a real school week and tell you what works in class and what gets in the way.</p>
-        <p class="track-h">You get</p>
-        <ul class="ticks"><li>A test in 38-minute periods on shared Chromebooks</li><li>Every fact and number checked</li><li>Written notes you can act on</li></ul>
         <div class="track-links"><a class="tl" href="#contact">Ask about a review</a></div>
       </article>
     </div>
@@ -657,10 +638,6 @@ form .btn{width:100%;margin-top:4px}
       <li style="--i:1"><span class="n" aria-hidden="true">2</span><h3>A first build or workshop</h3><p>One tool built for one real problem, or one workshop for your staff. Something you can see working within a few weeks.</p></li>
       <li style="--i:2"><span class="n" aria-hidden="true">3</span><h3>Keep going, or take it from here</h3><p>Add coaching or monthly help, or run it yourselves. Either way, your team understands everything we build.</p></li>
     </ol>
-    </div>
-    <div class="fit rv">
-      <strong>Good fit for:</strong>
-      <span>Small businesses</span><span>Jewish day schools and yeshivas</span><span>Private and independent schools</span><span>Public and charter schools</span><span><span class="nw">Ed-tech</span> teams</span>
     </div>
   </div>
 </section>
